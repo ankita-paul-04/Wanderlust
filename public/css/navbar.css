@@ -1,0 +1,26 @@
+.search-btn{
+    background-color: #fe424d;
+    color: #fff;
+    border-radius: 25px;
+    padding: 0 2rem;
+    border: none;
+}
+.search-btn:hover{
+    background-color: #fe424d;
+    color: #fff;
+}
+.fa-magnifying-glass{
+    display: inline;
+    margin-right: 0.7rem;
+}
+.search-inp{
+    border-radius: 25px;
+    padding: 0.5rem 4rem;
+    border: 1px solid black;
+}
+
+@media (max-width: 576px) {
+    .search-container {
+        display: none !important;
+    }
+}
